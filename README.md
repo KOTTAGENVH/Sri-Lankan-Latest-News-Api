@@ -60,6 +60,14 @@ When **Version 0 (v0)** was originally launched, many leading Sri Lankan news ou
 
 ---
 
+## 🏗️ Architecture
+
+- **server/** – NestJS API (REST v0/v1 + GraphQL history), MongoDB Atlas Search, server side caching, deployed on Vercel
+- **embedding_server/** – Python service that generates embeddings 
+- **.github/workflows/** – scheduled scraping and health checks for the cron jobs and scrapers
+
+---
+
 ## ⚖️ Legal & Attribution
 
 Full terms: [Terms & Conditions](https://www.nowenkottage.com/legal)
