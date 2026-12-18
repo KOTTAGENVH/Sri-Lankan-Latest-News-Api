@@ -10,22 +10,13 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { GraphQLModule } from '@nestjs/graphql';
 import { ApolloDriver, ApolloDriverConfig } from '@nestjs/apollo';
-import { ThrottlerModule } from '@nestjs/throttler';
+import { RateLimitGuard } from './rate_limit/rate.limit.guard.js';
 import { ApolloServerPluginLandingPageDisabled } from '@apollo/server/plugin/disabled';
-import { CustomThrottlerGuard } from './throtler.guard.js';
 import { CacheModule } from 	'./cache/cache.module.js';
 
 @Module({
   imports: [
     CacheModule.forRoot({ ttl: 60_000, max: 2000 }),
-    ThrottlerModule.forRoot({
-      throttlers: [
-        {
-          ttl: 60_000,
-          limit: 100,
-        },
-      ],
-    }),
     ConfigModule.forRoot({
       isGlobal: true,
       envFilePath: '.env',
@@ -87,7 +78,7 @@ import { CacheModule } from 	'./cache/cache.module.js';
     },
     {
       provide: APP_GUARD,
-      useClass: CustomThrottlerGuard,
+      useClass: RateLimitGuard,
     },
     AppService,
   ],
