@@ -1,19 +1,19 @@
 import { HttpException, Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
-import { LatestNewsModule } from './latest-news/latest_news.module';
-import { NotFoundFilter } from './not-found-filter';
+import { AppController } from './app.controller.js'
+import { AppService } from './app.service.js';
+import { LatestNewsModule } from './latest-news/latest_news.module.js';
+import { NotFoundFilter } from './not-found-filter.js';
 import { APP_FILTER, APP_GUARD } from '@nestjs/core';
-import { HistoryModule } from './history/history.module';
-import { CronJobModule } from './cron_job/cron_job.module';
+import { HistoryModule } from './history/history.module.js';
+import { CronJobModule } from './cron_job/cron_job.module.js';
 import { MongooseModule } from '@nestjs/mongoose';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { GraphQLModule } from '@nestjs/graphql';
 import { ApolloDriver, ApolloDriverConfig } from '@nestjs/apollo';
 import { ThrottlerModule } from '@nestjs/throttler';
 import { ApolloServerPluginLandingPageDisabled } from '@apollo/server/plugin/disabled';
-import { CustomThrottlerGuard } from './throtler.guard';
-import { CacheModule } from './cache/cache.module';
+import { CustomThrottlerGuard } from './throtler.guard.js';
+import { CacheModule } from 	'./cache/cache.module.js';
 
 @Module({
   imports: [

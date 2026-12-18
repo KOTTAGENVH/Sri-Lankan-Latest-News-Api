@@ -3,7 +3,7 @@ import {
   CACHE_OPTIONS,
   CacheOptions,
   MemoryCacheService,
-} from './cache.service';
+} from './cache.service.js';
 
 @Global()
 @Module({})

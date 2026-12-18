@@ -1,6 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { HistoryResolver } from './history.resolver';
-import { HistoryService } from './history.service';
+import { HistoryResolver } from './history.resolver.js';
+import { HistoryService } from './history.service.js';
 
 describe('HistoryResolver', () => {
   let resolver: HistoryResolver;

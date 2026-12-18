@@ -1,6 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { LatestNewsService } from './latest_news.service';
-import { CacheModule } from '../cache/cache.module';
+import { LatestNewsService } from './latest_news.service.js';
+import { CacheModule } from '../cache/cache.module.js';
 
 jest.setTimeout(20000);
 

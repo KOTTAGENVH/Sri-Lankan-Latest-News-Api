@@ -8,8 +8,8 @@ import {
   Query,
   UseGuards,
 } from '@nestjs/common';
-import { LatestNewsService } from './latest_news.service';
-import { PublicApiGuard } from '../helper/api_guard';
+import { LatestNewsService } from './latest_news.service.js';
+import { PublicApiGuard } from '../helper/api_guard.js';
 
 @UseGuards(PublicApiGuard)
 @Controller('latest-news')

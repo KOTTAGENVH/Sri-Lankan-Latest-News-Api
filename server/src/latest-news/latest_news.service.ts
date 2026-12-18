@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
-import { MemoryCacheService } from '../cache/cache.service';
+import { MemoryCacheService } from '../cache/cache.service.js';
 import * as cheerio from 'cheerio';
-import { safeUrl, cleanField } from '../helper/fieldCleaner';
+import { safeUrl, cleanField } from '../helper/fieldCleaner.js';
 import { createHash } from 'crypto';
-import { clampPage, clampSection } from '../helper/pagination';
+import { clampPage, clampSection } from '../helper/pagination.js';
 
 import {
   BBCSinhalaArticle,
@@ -13,7 +13,7 @@ import {
   Severity,
   VulnItem,
   SourceMeta,
-} from './interfaces';
+} from './interfaces.js';
 
 @Injectable()
 export class LatestNewsService {

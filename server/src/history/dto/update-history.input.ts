@@ -1,4 +1,4 @@
-import { CreateHistoryInput } from './create-history.input';
+import { CreateHistoryInput } from './create-history.input.js';
 import { InputType, Field, Int, PartialType } from '@nestjs/graphql';
 
 @InputType()

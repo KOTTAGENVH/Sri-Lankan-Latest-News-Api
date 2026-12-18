@@ -2,9 +2,9 @@ import { Injectable, Logger } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { createHash } from 'crypto';
 import { Model } from 'mongoose';
-import { News, NewsDocument } from '../database/mongodb/schemas/news.schema';
-import { LatestNewsService } from '../latest-news/latest_news.service';
-import { IRDItem, VulnItem } from '../latest-news/interfaces';
+import { News, NewsDocument } from '../database/mongodb/schemas/news.schema.js';
+import { LatestNewsService } from '../latest-news/latest_news.service.js';
+import { IRDItem, VulnItem } from '../latest-news/interfaces.js';
 
 interface UpsertPayload {
   id: string;
