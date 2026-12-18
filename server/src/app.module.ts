@@ -33,7 +33,7 @@ import { CacheModule } from 	'./cache/cache.module.js';
     GraphQLModule.forRoot<ApolloDriverConfig>({
       driver: ApolloDriver,
       autoSchemaFile: true,
-      playground: process.env.NODE_ENV !== 'production',
+      graphiql: process.env.NODE_ENV !== 'production',
       introspection: process.env.NODE_ENV !== 'production',
       context: ({ req, res }) => ({ req, res }),
       formatError: (formattedError, error) => {
