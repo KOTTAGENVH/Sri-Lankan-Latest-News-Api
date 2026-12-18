@@ -4,6 +4,7 @@
   "description": "Sri Lankan latest news aggregator API",
   "author": "Nowen Kottage (www.nowenkottage.com)",
   "private": true,
+  "type": "module",
   "license": "Apache-2.0",
   "scripts": {
     "build": "nest build",
