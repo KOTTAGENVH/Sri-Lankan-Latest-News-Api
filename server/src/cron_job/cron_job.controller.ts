@@ -5,8 +5,8 @@ import {
   Param,
   UseGuards,
 } from '@nestjs/common';
-import { CronJobService } from './cron_job.service';
-import { ApiKeyGuard } from '../helper/api_guard';
+import { CronJobService } from './cron_job.service.js';
+import { ApiKeyGuard } from '../helper/api_guard.js';
 
 @UseGuards(ApiKeyGuard)
 @Controller('cronjob/v1')

@@ -1,6 +1,6 @@
 import { NestFactory } from '@nestjs/core';
-import { AppModule } from './app.module';
-import { AllExceptionsFilter } from './helper/all_exception_filter';
+import { AppModule } from './app.module.js';
+import { AllExceptionsFilter } from './helper/all_exception_filter.js';
 
 async function bootstrap() {
   try {

@@ -1,8 +1,8 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { BadRequestException } from '@nestjs/common';
-import { LatestNewsController } from './latest_news.controller';
-import { LatestNewsService } from './latest_news.service';
-import { PublicApiGuard } from '../helper/api_guard';
+import { LatestNewsController } from './latest_news.controller.js';
+import { LatestNewsService } from './latest_news.service.js';
+import { PublicApiGuard } from '../helper/api_guard.js';
 
 describe('LatestNewsController', () => {
   let controller: LatestNewsController;

@@ -8,9 +8,9 @@ import {
 } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { News, NewsDocument } from '../database/mongodb/schemas/news.schema';
-import { clampPage, clampLimit } from '../helper/pagination';
-import { MemoryCacheService } from '../cache/cache.service';
+import { News, NewsDocument } from '../database/mongodb/schemas/news.schema.js';
+import { clampPage, clampLimit } from '../helper/pagination.js';
+import { MemoryCacheService } from '../cache/cache.service.js';
 
 @Injectable()
 export class HistoryService {

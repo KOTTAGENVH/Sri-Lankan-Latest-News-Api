@@ -1,4 +1,4 @@
-import { Severity } from '../latest-news/interfaces';
+import { Severity } from '../latest-news/interfaces.js';
 
 export function cvssSeverity(score: number): Severity {
   if (score >= 9) return 'critical';

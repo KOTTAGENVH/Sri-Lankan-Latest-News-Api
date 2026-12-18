@@ -1,9 +1,9 @@
 import { Resolver, Query, Args, Int } from '@nestjs/graphql';
-import { HistoryService } from './history.service';
-import { History } from './entities/history.entity';
-import { PublicApiGuard } from '../helper/api_guard';
+import { HistoryService } from './history.service.js';
+import { History } from './entities/history.entity.js';
+import { PublicApiGuard } from '../helper/api_guard.js';
 import { UseGuards } from '@nestjs/common';
-// import { SemanticSearchResult } from './entities/sematic_search.entity';
+// import { SemanticSearchResult } from './entities/sematic_search.entity.js';
 
 @UseGuards(PublicApiGuard)
 @Resolver(() => History)

@@ -1,5 +1,5 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { CronJobService } from './cron_job.service';
+import { CronJobService } from './cron_job.service.js';
 
 describe('CronJobService', () => {
   let service: CronJobService;

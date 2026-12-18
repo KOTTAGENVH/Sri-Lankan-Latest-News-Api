@@ -1,8 +1,8 @@
 import { Module } from '@nestjs/common';
-import { HistoryService } from './history.service';
-import { HistoryResolver } from './history.resolver';
+import { HistoryService } from './history.service.js';
+import { HistoryResolver } from './history.resolver.js';
 import { MongooseModule } from '@nestjs/mongoose';
-import { News, NewsSchema } from '../database/mongodb/schemas/news.schema';
+import { News, NewsSchema } from '../database/mongodb/schemas/news.schema.js';
 
 @Module({
   imports: [
